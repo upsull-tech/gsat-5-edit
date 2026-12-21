@@ -1,9 +1,10 @@
-Optimizing database communication protocols for student record synchronization
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<html lang="ko"><head></head><body>Optimizing database communication protocols for student record synchronization
+
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>2023 GSAT 5급 제5회 최종모의고사 (120문항 · 학생/관리자 통합)</title>
   <style>
     /* =========================================
@@ -1024,8 +1025,8 @@ Optimizing database communication protocols for student record synchronization
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
     }
   </style>
-</head>
-<body>
+
+
   <main class="app">
     <!-- ==================== 상단 고정 헤더 ==================== -->
     <header class="app-header">
@@ -1075,7 +1076,7 @@ Optimizing database communication protocols for student record synchronization
 
       <div class="card hero-card">
         <span class="hero-badge">고3 필기 실전 대비 · 학생·관리자 통합</span>
-        <h1 class="hero-title">2023 GSAT 5급<br />제5회 최종모의고사</h1>
+        <h1 class="hero-title">2023 GSAT 5급<br>제5회 최종모의고사</h1>
         <p class="hero-sub">채점 · 취약영역 분석 · 클라우드 실시간 동기화</p>
 
         <div class="mode-grid">
@@ -1099,7 +1100,7 @@ Optimizing database communication protocols for student record synchronization
           </div>
           <label class="toggle-inline">
             <span>보기 선택 시 즉시 정답·해설 표시</span>
-            <input type="checkbox" id="practice-instant-toggle" checked style="width:20px; height:20px; accent-color:var(--primary);" />
+            <input type="checkbox" id="practice-instant-toggle" checked="" style="width:20px; height:20px; accent-color:var(--primary);">
           </label>
         </div>
 
@@ -1111,8 +1112,8 @@ Optimizing database communication protocols for student record synchronization
       </div>
 
       <div class="card" style="padding:14px 16px; font-size:13.5px; color:var(--text-sub); line-height:1.6;">
-        <strong>💡 학습 및 기록 보관 안내</strong><br />
-        • 상단의 <strong>[👤 학생 전환]</strong>에서 본인 <strong>학번(예: 30215)과 이름</strong>을 입력하면 성적·진행 중 시험·오답노트가 자동 저장·복원됩니다.<br />
+        <strong>💡 학습 및 기록 보관 안내</strong><br>
+        • 상단의 <strong>[👤 학생 전환]</strong>에서 본인 <strong>학번(예: 30215)과 이름</strong>을 입력하면 성적·진행 중 시험·오답노트가 자동 저장·복원됩니다.<br>
         • 새로고침하거나 다른 기기에서 접속해도 같은 학번·이름을 입력하면 기록이 이어집니다.
       </div>
     </section>
@@ -1128,9 +1129,9 @@ Optimizing database communication protocols for student record synchronization
       </div>
 
       <div id="exam-tabs" class="exam-tabs">
-        <button type="button" class="exam-tab active" data-period="0">1교시 수리<br /><span id="tab-status-0">진행중</span></button>
-        <button type="button" class="exam-tab" data-period="1">2교시 추리<br /><span id="tab-status-1">대기</span></button>
-        <button type="button" class="exam-tab" data-period="2">3교시 지각<br /><span id="tab-status-2">대기</span></button>
+        <button type="button" class="exam-tab active" data-period="0">1교시 수리<br><span id="tab-status-0">진행중</span></button>
+        <button type="button" class="exam-tab" data-period="1">2교시 추리<br><span id="tab-status-1">대기</span></button>
+        <button type="button" class="exam-tab" data-period="2">3교시 지각<br><span id="tab-status-2">대기</span></button>
       </div>
 
       <div class="progress-track">
@@ -1285,7 +1286,7 @@ Optimizing database communication protocols for student record synchronization
         <div class="form-group" style="margin-bottom:8px;">
           <label class="form-label" for="adm-cloud-url-input">구글 Apps Script 웹 앱 URL</label>
           <div style="display:grid; grid-template-columns:1fr auto; gap:6px;">
-            <input type="url" id="adm-cloud-url-input" class="form-input" style="font-size:13px;" placeholder="https://script.google.com/macros/s/.../exec" />
+            <input type="url" id="adm-cloud-url-input" class="form-input" style="font-size:13px;" placeholder="https://script.google.com/macros/s/.../exec">
             <button type="button" id="btn-adm-save-cloud-url" class="btn btn-primary btn-sm" style="min-height:46px;">테스트·저장</button>
           </div>
         </div>
@@ -1296,10 +1297,10 @@ Optimizing database communication protocols for student record synchronization
         </div>
 
         <div id="adm-cloud-guide-box" class="hidden" style="margin-top:10px; padding:11px; background:#fff; border:1px solid var(--border); border-radius:10px; font-size:12.5px; color:var(--text-sub); line-height:1.6;">
-          <strong>📌 3분 연결 순서:</strong><br/>
-          1. 위 <strong>[📋 Apps Script 복사]</strong> 버튼을 누릅니다.<br/>
-          2. 새 구글 시트(<code>sheets.new</code>) → 상단 <strong>확장 프로그램 → Apps Script</strong> 클릭 후 기존 코드를 지우고 붙여넣기·저장합니다.<br/>
-          3. 우측 상단 <strong>배포 → 새 배포 → 유형: 웹 앱</strong> 선택 → 실행 주체 <strong>[나]</strong>, 액세스 권한 <strong>[모든 사용자]</strong> 선택 후 배포합니다.<br/>
+          <strong>📌 3분 연결 순서:</strong><br>
+          1. 위 <strong>[📋 Apps Script 복사]</strong> 버튼을 누릅니다.<br>
+          2. 새 구글 시트(<code>sheets.new</code>) → 상단 <strong>확장 프로그램 → Apps Script</strong> 클릭 후 기존 코드를 지우고 붙여넣기·저장합니다.<br>
+          3. 우측 상단 <strong>배포 → 새 배포 → 유형: 웹 앱</strong> 선택 → 실행 주체 <strong>[나]</strong>, 액세스 권한 <strong>[모든 사용자]</strong> 선택 후 배포합니다.<br>
           4. 발급된 <strong>웹 앱 URL</strong>을 위 칸에 넣고 <strong>[테스트·저장]</strong> → <strong>[📥 배포용 index.html 다운로드]</strong> 후 GitHub에 업로드하면 완료!
         </div>
       </div>
@@ -1324,18 +1325,21 @@ Optimizing database communication protocols for student record synchronization
         <div style="display:grid; grid-template-columns:1fr 1fr auto; gap:6px; align-items:end;">
           <div>
             <label class="form-label" for="adm-new-id">학번</label>
-            <input type="text" id="adm-new-id" class="form-input" placeholder="30215" maxlength="12" />
+            <input type="text" id="adm-new-id" class="form-input" placeholder="30215" maxlength="12">
           </div>
           <div>
             <label class="form-label" for="adm-new-name">이름</label>
-            <input type="text" id="adm-new-name" class="form-input" placeholder="김민준" maxlength="12" />
+            <input type="text" id="adm-new-name" class="form-input" placeholder="김민준" maxlength="12">
           </div>
           <button type="button" id="btn-adm-add-student" class="btn btn-primary btn-sm" style="min-height:46px; padding:0 14px;">등록</button>
         </div>
 
         <div id="adm-bulk-reg-box" class="hidden" style="margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
           <div class="form-label">출석부 명단 붙여넣기 (한 줄에 한 명씩: 학번 이름)</div>
-          <textarea id="adm-bulk-reg-text" class="nb-memo-input" style="min-height:92px; background:#fff;" placeholder="예시:&#10;30201 김민준&#10;30202 이서연&#10;30203 박지훈"></textarea>
+          <textarea id="adm-bulk-reg-text" class="nb-memo-input" style="min-height:92px; background:#fff;" placeholder="예시:
+30201 김민준
+30202 이서연
+30203 박지훈"></textarea>
           <button type="button" id="btn-adm-bulk-reg-run" class="btn btn-success btn-sm" style="width:100%; min-height:42px; margin-top:6px;">명단 일괄 등록 실행</button>
         </div>
       </div>
@@ -1350,7 +1354,7 @@ Optimizing database communication protocols for student record synchronization
           </select>
         </div>
 
-        <input type="text" id="adm-search-input" class="form-input" placeholder="🔍 학번 또는 이름으로 학생 검색..." style="margin-bottom:10px;" />
+        <input type="text" id="adm-search-input" class="form-input" placeholder="🔍 학번 또는 이름으로 학생 검색..." style="margin-bottom:10px;">
         <div id="adm-student-list" style="display:flex; flex-direction:column; gap:10px;"></div>
       </div>
 
@@ -1376,7 +1380,7 @@ Optimizing database communication protocols for student record synchronization
           <button type="button" id="btn-adm-restore-json" class="btn btn-secondary btn-sm" style="width:100%; min-height:40px; font-size:12px;">📂 JSON 복원</button>
           <button type="button" id="btn-adm-clear-records" class="btn btn-danger btn-sm" style="width:100%; min-height:40px; font-size:12px;">🗑️ 성적초기화</button>
         </div>
-        <input type="file" id="adm-restore-file-input" accept=".json" class="hidden" />
+        <input type="file" id="adm-restore-file-input" accept=".json" class="hidden">
 
         <div class="record-table-wrap" style="margin-top:12px;">
           <table class="record-table">
@@ -1458,7 +1462,7 @@ Optimizing database communication protocols for student record synchronization
       <div class="form-group">
         <label class="form-label" for="input-admin-pw">관리자 비밀번호</label>
         <div style="display:grid; grid-template-columns:1fr auto; gap:6px;">
-          <input type="password" id="input-admin-pw" class="form-input" placeholder="비밀번호 입력" autocomplete="off" />
+          <input type="password" id="input-admin-pw" class="form-input" placeholder="비밀번호 입력" autocomplete="off">
           <button type="button" id="btn-toggle-pw-vis" class="btn btn-secondary btn-sm" style="min-height:46px;">보기</button>
         </div>
       </div>
@@ -1484,11 +1488,11 @@ Optimizing database communication protocols for student record synchronization
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
           <div class="form-group">
             <label class="form-label" for="input-student-id">학번 (반·번호)</label>
-            <input type="text" id="input-student-id" class="form-input" placeholder="예: 30215" maxlength="12" />
+            <input type="text" id="input-student-id" class="form-input" placeholder="예: 30215" maxlength="12">
           </div>
           <div class="form-group">
             <label class="form-label" for="input-student-name">학생 이름</label>
-            <input type="text" id="input-student-name" class="form-input" placeholder="예: 김민준" maxlength="12" />
+            <input type="text" id="input-student-name" class="form-input" placeholder="예: 김민준" maxlength="12">
           </div>
         </div>
         <button type="button" id="btn-register-student" class="btn btn-primary" style="min-height:46px; font-size:15px;">등록 및 선택 (기존 기록 자동 불러오기)</button>
@@ -1512,8 +1516,8 @@ Optimizing database communication protocols for student record synchronization
       <div style="background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:12px;">
         <div class="form-label">학생 학번 · 이름 수정</div>
         <div style="display:grid; grid-template-columns:1fr 1fr auto; gap:6px;">
-          <input type="text" id="sd-edit-id" class="form-input" placeholder="학번" maxlength="12" />
-          <input type="text" id="sd-edit-name" class="form-input" placeholder="이름" maxlength="12" />
+          <input type="text" id="sd-edit-id" class="form-input" placeholder="학번" maxlength="12">
+          <input type="text" id="sd-edit-name" class="form-input" placeholder="이름" maxlength="12">
           <button type="button" id="btn-sd-save-info" class="btn btn-primary btn-sm" style="min-height:46px;">수정</button>
         </div>
       </div>
@@ -1545,7 +1549,7 @@ Optimizing database communication protocols for student record synchronization
       const INITIAL_DOC_SNAPSHOT = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
 
       // ▼ 관리자 모드에서 배포용 index.html 생성 시 아래 줄에 URL이 자동 삽입됩니다 ▼
-      const DEFAULT_CLOUD_URL = "/*__CLOUD_URL_START__*/" + "" + "/*__CLOUD_URL_END__*/";
+      const DEFAULT_CLOUD_URL = "/*__CLOUD_URL_START__*/" + "https://script.google.com/macros/s/AKfycbz9kpCd1YZumW9Jn4ixEln5REBFBFy2z6ro4oMutIrov5JQenjjHb8iMmxyEk6oDP26/exec" + "/*__CLOUD_URL_END__*/";
 
       const $ = (id) => document.getElementById(id);
       const CIRCLES = ["①", "②", "③", "④"];
@@ -4576,8 +4580,4 @@ function doPost(e) {
       syncStudentUI();
       hydrateFromIDBAndCloud();
     })();
-  </script>
-</body>
-</html>
-gsat_5th_mock_exam.html
-gsat_5th_mock_exam.html 항목을 표시하는 중입니다.
+  </script></body></html>
